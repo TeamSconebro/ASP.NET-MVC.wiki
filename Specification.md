@@ -43,16 +43,17 @@ ICollection of UserId
 
 Main Menu ->    
 Active Contests Column -> every block has Title, Description..., Deadline Date      
-(Contests are order by StartDate, Descending), onclick at the block -> link to /Contest/Details    
-Archieve Contests Column -> the same like Active Contests Column    
+(Contests are order by StartDate, Descending),      
+onclick at the block -> link to /Contest/Details         
+Archieve Contests Column -> the same like Active Contests Column      
 Footer ->    
 ***
 ## Contest Details Page -> /Contest/Details
-Main Menu ->   
-Title   
-Description(Full)
-Deadline Date
-Right column -> if User is logged in AND is Owner -> buttons Edit, Dismiss, Finalize       
+Main Menu ->       
+Title         
+Description(Full)       
+Deadline Date        
+Right column -> if User is logged in AND is Owner -> buttons Edit, Dismiss, Finalize           
 -> if User is logged in AND is participant -> button Upload Picture         
 -> if User is logged in AND Open Contest -> button Upload Picture      
 -> if User is logged in AND is not participant(Close Contest)-> no buttons      
@@ -63,17 +64,17 @@ Columns(3 or 2) with Pictures -> every picture has
 --- Pagination ---         
 Footer ->        
 ***
-### Create Contest Page -> /Contest/Create     
+### Create Contest Page -> /Contest/Create       
 Main Menu ->        
 Title -> TextBox        
 Description ->    TextArea         
-Reward -> SelectList ->      
-Voting -> SelectList -> Open, Close        
-Participation -> SelectList -> Open, Close      
+Reward -> SelectList ->        
+Voting -> SelectList -> Open, Close         
+Participation -> SelectList -> Open, Close          
 -> if is Close -> display: MultiSelect with Users to participate          
 Deadline -> SelectList -> byTime, byParticipants        
 -> if byTime -> display: DateTimePicker        
--> if byParticipants -> display: NumberInputBox      
+-> if byParticipants -> display: NumberInputBox        
 ***    
 
 
